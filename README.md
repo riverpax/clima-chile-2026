@@ -7,7 +7,7 @@ precipitaciones diarias de 33 estaciones de la **DGAC** publicadas en
 [datos.gob.cl](https://datos.gob.cl), las analiza con **pandas** y las muestra con
 **matplotlib**.
 
-**App publicada:** _(agregar aquí el link de Streamlit Community Cloud)_
+**App publicada:** <https://clima-chile-2026.streamlit.app>
 
 ## Pregunta que responde
 
